@@ -1,0 +1,7 @@
+# Visual Studio временные файлы
+.vs/
+bin/
+obj/
+*.ipch
+*.suo
+*.user
