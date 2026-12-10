@@ -20,7 +20,6 @@
 - GLFW 3.x — окно и ввод;
 - GLM — векторы и матрицы;
 - GLAD 2 — загрузка функций OpenGL;
-- stb_image — опционально для изображений-текстур.
 
 ## Структура
 
@@ -39,18 +38,6 @@ CartoonRenderer/
     ├── glad/
     └── stb/
 ```
-
-## Подключение библиотек
-
-CMake не используется. В Visual Studio уже настроены относительные пути к папке `external`. Скопируйте установленные библиотеки в следующие места. Подробный перечень файлов приведён в `external/README.txt`.
-
-**GLFW:** `external/glfw/include/GLFW/glfw3.h` и `external/glfw/lib-vc2026/glfw3.lib`. Если у вас папка библиотеки называется `lib-vc2022` или `lib-vc2019`, оставьте её название — проект ищет эти варианты тоже. При динамической сборке положите `glfw3.dll` рядом с `.lib`.
-
-**GLM:** `external/glm/glm/glm.hpp` (скопируйте всю папку `glm` из дистрибутива).
-
-**GLAD 2:** `external/glad/include/glad/gl.h`, `external/glad/include/KHR/khrplatform.h`, `external/glad/src/gl.c`. Используется GLAD 2 для OpenGL 3.3 Core.
-
-**stb_image:** необязателен для включённой модели голубя. В текущем `model.mtl` заданы цвета материалов `Kd`, ссылок на `map_Kd` нет. Чтобы включить загрузку изображений для других моделей, положите `stb_image.h` в `external/stb`.
 
 ## Сборка и запуск
 
